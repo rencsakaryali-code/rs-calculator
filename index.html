@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RS Calculator</title>
+<meta name="claude:search" content="A working graphing calculator with a color screen and a full keypad. Enter expressions, plot and trace functions, read tables, run statistics and regressions, solve equations, use matrices, finance, unit conversion and a periodic table. A user manual with search and worked examples is built in. Black handheld look with light number keys, blue and green shift keys. Scientific calculator, graphing calc, grapher.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#141519">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="RS Calculator">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="pwa.css">
+</head>
+<body>
+<main id="calc">
+  <section id="top">
+    <header><span id="brand">RS Calculator<i></i><i></i><i></i><i></i></span><button id="help" type="button"><svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true"><path d="M8 3.6C6.6 2.5 4.6 2.2 1.8 2.3v10.4c2.8-.1 4.8.2 6.2 1.3 1.4-1.1 3.4-1.4 6.2-1.3V2.3C11.4 2.2 9.4 2.5 8 3.6zm0 0V14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>User manual</button></header>
+    <div id="lcd" role="region" aria-label="Calculator screen">
+      <div id="bar"><span id="status"></span><button id="big" type="button" aria-label="Expand screen"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M9.5 2H14v4.5M6.5 14H2V9.5M14 2 9.5 6.5M2 14l4.5-4.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></button></div>
+      <div id="body"></div>
+    </div>
+  </section>
+  <section id="pad" aria-label="Keypad"></section>
+</main>
+<script src="engine.js"></script>
+<script src="data.js"></script>
+<script src="program.js"></script>
+<script src="ui.js"></script>
+<script src="manual.js"></script>
+<script src="pwa.js"></script>
+</body>
+</html>
